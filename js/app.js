@@ -1,22 +1,18 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Mobile Navigation Toggle
+    // Mobile Nav Toggle Logic
     const mobileMenu = document.getElementById('mobile-menu');
     const navMenu = document.querySelector('.nav-menu');
-
     if (mobileMenu) {
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
         });
     }
 
-    // Handle Support Ticket Form Submission
+    // Submit Action Hook
     const ticketForm = document.getElementById('ticket-form');
-
     if (ticketForm) {
         ticketForm.addEventListener('submit', (e) => {
-            e.preventDefault(); // Stop the page from reloading automatically
-
-            // Gather values directly from the input fields
+            e.preventDefault();
             const ticketData = {
                 username: document.getElementById('username').value.trim(),
                 email: document.getElementById('email').value.trim(),
@@ -24,17 +20,64 @@ document.addEventListener('DOMContentLoaded', () => {
                 subject: document.getElementById('subject').value.trim(),
                 message: document.getElementById('message').value.trim()
             };
-
-            // Process saving through our storage engine
             const saved = TicketStorage.saveTicket(ticketData);
-
             if (saved) {
                 alert(`Purple Hearts! 💜 Your ticket (${saved.id}) has been submitted successfully.`);
-                ticketForm.reset(); // Clear form fields
-                
-                // Redirect user automatically to their list of tickets
+                ticketForm.reset();
                 window.location.href = 'tickets.html';
             }
+        });
+    }
+
+    // Dynamic List Dashboard Population
+    const wrapper = document.getElementById('tickets-wrapper');
+    if (wrapper) {
+        const loadAndDisplayTickets = (filterStatus = 'all') => {
+            const list = TicketStorage.getAllTickets();
+            wrapper.innerHTML = '';
+            const filtered = filterStatus === 'all' ? list : list.filter(t => t.status === filterStatus);
+
+            if (filtered.length === 0) {
+                wrapper.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fa-solid fa-folder-open" style="font-size:3rem; color:#C0C0DF; margin-bottom:1rem;"></i>
+                        <h3>No Tickets Found</h3>
+                        <p>There are no tracking tickets matching this status view parameters.</p>
+                        <a href="create-ticket.html" class="btn btn-primary" style="margin-top: 1rem;">Create a Ticket</a>
+                    </div>`;
+                return;
+            }
+
+            filtered.forEach(ticket => {
+                const card = document.createElement('div');
+                card.className = 'ticket-card';
+                card.innerHTML = `
+                    <div class="ticket-info">
+                        <h3>${ticket.subject}</h3>
+                        <div class="ticket-meta">
+                            <span><i class="fa-solid fa-hashtag"></i> ${ticket.id}</span>
+                            <span><i class="fa-solid fa-layer-group"></i> ${ticket.category}</span>
+                            <span><i class="fa-solid fa-calendar"></i> ${ticket.createdAt}</span>
+                            <span><i class="fa-solid fa-user"></i> ${ticket.username}</span>
+                        </div>
+                        <p class="ticket-message">${ticket.message}</p>
+                    </div>
+                    <div>
+                        <span class="status-badge ${ticket.status.toLowerCase().replace(' ', '-')}">${ticket.status}</span>
+                    </div>`;
+                wrapper.appendChild(card);
+            });
+        };
+
+        loadAndDisplayTickets();
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                e.target.classList.add('active');
+                loadAndDisplayTickets(e.target.getAttribute('data-filter'));
+            });
         });
     }
 });

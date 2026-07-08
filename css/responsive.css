@@ -1,9 +1,5 @@
 @media screen and (max-width: 768px) {
-    /* Mobile Navbar Transformation */
-    .menu-toggle {
-        display: block;
-    }
-
+    .menu-toggle { display: block; }
     .nav-menu {
         display: none;
         flex-direction: column;
@@ -13,37 +9,9 @@
         width: 100%;
         background-color: var(--white);
         padding: 1.5rem;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
         gap: 1.5rem;
-        text-align: center;
     }
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    /* Mobile Hero Layout Adjustments */
-    .hero-container {
-        flex-direction: column;
-        text-align: center;
-        gap: 2rem;
-    }
-
-    .hero-content h1 {
-        font-size: 2.2rem;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        gap: 1rem;
-    }
-
-    .hero-badge {
-        display: none;
-    }
-    
-    /* Mobile Form Layout Adjustments */
-    .form-container {
-        padding: 1.5rem;
-    }
+    .nav-menu.active { display: flex; }
+    .hero-container { flex-direction: column; text-align: center; }
+    .hero-badge { display: none; }
 }

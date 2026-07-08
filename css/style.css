@@ -1,17 +1,12 @@
-/* ==========================================================================
-   GLOBAL VARIABLES & RESET
-   ========================================================================== */
 :root {
     --primary-purple: #6A0DAD;
     --light-purple: #A855F7;
     --dark-bg: #1E1E2F;
     --white: #FFFFFF;
     --gray-bg: #ECECEC;
-    
     --success: #22C55E;
     --warning: #FACC15;
     --danger: #EF4444;
-
     --font-heading: 'Poppins', sans-serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -32,9 +27,6 @@ body {
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   NAVIGATION BAR
-   ========================================================================== */
 .navbar {
     background-color: var(--white);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
@@ -86,9 +78,6 @@ body {
     color: var(--primary-purple);
 }
 
-/* ==========================================================================
-   HOMEPAGE HERO SECTION
-   ========================================================================== */
 .hero-section {
     background-color: var(--dark-bg);
     color: var(--white);
@@ -117,7 +106,6 @@ body {
     font-size: 3rem;
     line-height: 1.2;
     margin-bottom: 1.5rem;
-    color: var(--white);
 }
 
 .hero-content h1 span {
@@ -128,12 +116,6 @@ body {
     font-size: 1.1rem;
     color: #A0A0B5;
     margin-bottom: 2.5rem;
-}
-
-/* BUTTONS */
-.hero-buttons {
-    display: flex;
-    gap: 1.5rem;
 }
 
 .btn {
@@ -152,6 +134,7 @@ body {
 .btn-primary {
     background-color: var(--primary-purple);
     color: var(--white);
+    border: none;
 }
 
 .btn-primary:hover {
@@ -160,18 +143,6 @@ body {
     box-shadow: 0 5px 15px rgba(168, 85, 247, 0.4);
 }
 
-.btn-secondary {
-    background-color: transparent;
-    color: var(--white);
-    border: 2px solid var(--light-purple);
-}
-
-.btn-secondary:hover {
-    background-color: rgba(168, 85, 247, 0.1);
-    transform: translateY(-2px);
-}
-
-/* FLOATING ICON ANIMATION */
 .hero-badge {
     font-size: 12rem;
     color: rgba(106, 13, 173, 0.15);
@@ -183,9 +154,6 @@ body {
     50% { transform: translateY(-15px); }
 }
 
-/* ==========================================================================
-   TICKET FORM SECTION
-   ========================================================================== */
 .form-section {
     padding: 4rem 2rem;
     background-color: var(--gray-bg);
@@ -237,30 +205,16 @@ body {
     font-family: var(--font-heading);
     font-weight: 600;
     font-size: 0.9rem;
-    color: var(--dark-bg);
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea {
+.form-group input, .form-group select, .form-group textarea {
     width: 100%;
     padding: 0.8rem 1rem;
     border: 1px solid #D0D0DF;
     border-radius: 6px;
     font-family: var(--font-body);
     font-size: 0.95rem;
-    color: var(--dark-bg);
     background-color: #FAFAFF;
-    transition: all 0.3s ease;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--light-purple);
-    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
-    background-color: var(--white);
 }
 
 .btn-submit {
@@ -274,13 +228,97 @@ body {
 
 .btn-submit:hover {
     background-color: var(--light-purple);
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(106, 13, 173, 0.3);
 }
 
-/* ==========================================================================
-   FOOTER
-   ========================================================================== */
+.tickets-section {
+    padding: 3rem 2rem;
+    background-color: var(--gray-bg);
+    flex: 1;
+}
+
+.tickets-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.tickets-header {
+    margin-bottom: 2rem;
+}
+
+.tickets-header h2 {
+    font-family: var(--font-heading);
+    color: var(--primary-purple);
+    font-size: 2rem;
+}
+
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.filter-btn {
+    background: #FAFAFF;
+    border: 1px solid #D0D0DF;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--primary-purple);
+    color: var(--white);
+}
+
+.tickets-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.ticket-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 5px solid var(--primary-purple);
+    display: flex;
+    justify-content: space-between;
+}
+
+.ticket-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #707085;
+    margin: 0.5rem 0;
+}
+
+.status-badge {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-badge.open { background: #DCFCE7; color: var(--success); }
+
+.empty-state {
+    text-align: center;
+    background: var(--white);
+    padding: 4rem 2rem;
+    border-radius: 12px;
+}
+
 .main-footer {
     background-color: #151522;
     color: #707080;

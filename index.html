@@ -4,28 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BTS Army Helpdesk</title>
+    <!-- Google Fonts: Poppins & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo">ARMY Helpdesk</div>
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-hands-holding-heart"></i> ARMY Helpdesk
+            </a>
+            
+            <!-- Hamburger Menu Icon for Mobile -->
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="create-ticket.html" class="nav-link">Create Ticket</a>
+                <a href="tickets.html" class="nav-link">My Tickets</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+        </div>
     </header>
 
     <main>
         <h1>Welcome to the BTS ARMY Helpdesk</h1>
-        <p>Phase 0: Project successfully initialized!</p>
+        <p>Phase 1: Navigation Bar added!</p>
     </main>
 
+    <!-- JS Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/app.js"></script>
 </body>
 </html>
-
 
 
 

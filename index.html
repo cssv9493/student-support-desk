@@ -4,30 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BTS Army Helpdesk</title>
-    <!-- Google Fonts: Poppins & Inter -->
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Custom CSS -->
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
 
-    <!-- Header / Navigation Bar -->
+    <!-- Header Navigation -->
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
                 <i class="fa-solid fa-hands-holding-heart"></i> ARMY Helpdesk
             </a>
             
-            <!-- Hamburger Menu Icon for Mobile -->
             <div class="menu-toggle" id="mobile-menu">
                 <i class="fa-solid fa-bars"></i>
             </div>
 
-            <!-- Navigation Links -->
             <nav class="nav-menu">
                 <a href="index.html" class="nav-link active">Home</a>
                 <a href="create-ticket.html" class="nav-link">Create Ticket</a>
@@ -38,12 +36,31 @@
         </div>
     </header>
 
-    <main>
-        <h1>Welcome to the BTS ARMY Helpdesk</h1>
-        <p>Phase 1: Navigation Bar added!</p>
+    <!-- Hero Section Banner -->
+    <main class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>We Are Bulletproof. <br><span>How Can We Help You, ARMY?</span></h1>
+                <p>Welcome to the ultimate BTS ARMY Helpdesk. Whether you have questions about upcoming concerts, Weverse memberships, album shipping, or light stick troubleshooting, our support system is here for you 24/7.</p>
+                <div class="hero-buttons">
+                    <a href="create-ticket.html" class="btn btn-primary">
+                        <i class="fa-solid fa-ticket"></i> Open a Ticket
+                    </a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-badge">
+                <i class="fa-solid fa-hands-holding-heart"></i>
+            </div>
+        </div>
     </main>
 
-    <!-- JS Scripts -->
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 BTS ARMY Helpdesk. Made with 💜 for ARMY.</p>
+    </footer>
+
+    <!-- Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/app.js"></script>
 </body>

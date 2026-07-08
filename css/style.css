@@ -1,0 +1,44 @@
+/* ==========================================================================
+   GLOBAL VARIABLES & RESET
+   ========================================================================== */
+:root {
+    /* BTS Color Palette */
+    --primary-purple: #6A0DAD;
+    --light-purple: #A855F7;
+    --dark-bg: #1E1E2F;
+    --white: #FFFFFF;
+    --gray-bg: #ECECEC;
+    
+    /* Status Colors */
+    --success: #22C55E;
+    --warning: #FACC15;
+    --danger: #EF4444;
+
+    /* Fonts */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--gray-bg);
+    color: var(--dark-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--primary-purple);
+}
+
+/* Temporary testing styles */
+main {
+    padding: 2rem;
+    text-align: center;
+}

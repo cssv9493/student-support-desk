@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Tickets - ARMY Helpdesk</title>
+    <title>My Requests - Student Support</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -16,15 +16,15 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <i class="fa-solid fa-hands-holding-heart"></i> ARMY Helpdesk
+                <i class="fa-solid fa-graduation-cap"></i> Student Support
             </a>
             <div class="menu-toggle" id="mobile-menu">
                 <i class="fa-solid fa-bars"></i>
             </div>
             <nav class="nav-menu">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="create-ticket.html" class="nav-link">Create Ticket</a>
-                <a href="tickets.html" class="nav-link active">My Tickets</a>
+                <a href="create-ticket.html" class="nav-link">Submit Inquiry</a>
+                <a href="tickets.html" class="nav-link active">My Requests</a>
                 <a href="dashboard.html" class="nav-link">Dashboard</a>
             </nav>
         </div>
@@ -33,8 +33,8 @@
     <main class="tickets-section">
         <div class="tickets-container">
             <div class="tickets-header">
-                <h2>Your Support Tickets</h2>
-                <p>Track, filter, and review the status of your open help requests.</p>
+                <h2>Track Your Inquiries</h2>
+                <p>Monitor the review status of your open support and administrative requests.</p>
             </div>
 
             <div class="filter-bar">
@@ -42,7 +42,7 @@
                 <div class="filter-buttons">
                     <button class="filter-btn active" data-filter="all">All</button>
                     <button class="filter-btn" data-filter="Open">Open</button>
-                    <button class="filter-btn" data-filter="In Progress">In Progress</button>
+                    <button class="filter-btn" data-filter="In Progress">Under Review</button>
                     <button class="filter-btn" data-filter="Resolved">Resolved</button>
                 </div>
             </div>
@@ -50,16 +50,16 @@
             <div id="tickets-wrapper" class="tickets-grid">
                 <div class="empty-state" id="empty-notice">
                     <i class="fa-solid fa-folder-open"></i>
-                    <h3>No Tickets Found</h3>
-                    <p>You haven't submitted any help desk requests yet.</p>
-                    <a href="create-ticket.html" class="btn btn-primary" style="margin-top: 1rem;">Create a Ticket</a>
+                    <h3>No Active Inquiries</h3>
+                    <p>You haven't submitted any support desk requests yet.</p>
+                    <a href="create-ticket.html" class="btn btn-primary" style="margin-top: 1rem;">Submit a Request</a>
                 </div>
             </div>
         </div>
     </main>
 
     <footer class="main-footer">
-        <p>&copy; 2026 BTS ARMY Helpdesk. Made with 💜 for ARMY.</p>
+        <p>&copy; 2026 Campus Student Support Services. All Rights Reserved.</p>
     </footer>
 
     <script src="js/storage.js"></script>

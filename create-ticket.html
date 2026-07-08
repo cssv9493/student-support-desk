@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create Ticket - ARMY Helpdesk</title>
+    <title>Submit Inquiry - Student Support</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -16,15 +16,15 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <i class="fa-solid fa-hands-holding-heart"></i> ARMY Helpdesk
+                <i class="fa-solid fa-graduation-cap"></i> Student Support
             </a>
             <div class="menu-toggle" id="mobile-menu">
                 <i class="fa-solid fa-bars"></i>
             </div>
             <nav class="nav-menu">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="create-ticket.html" class="nav-link active">Create Ticket</a>
-                <a href="tickets.html" class="nav-link">My Tickets</a>
+                <a href="create-ticket.html" class="nav-link active">Submit Inquiry</a>
+                <a href="tickets.html" class="nav-link">My Requests</a>
                 <a href="dashboard.html" class="nav-link">Dashboard</a>
             </nav>
         </div>
@@ -33,52 +33,52 @@
     <main class="form-section">
         <div class="form-container">
             <div class="form-header">
-                <h2>Open a Support Ticket</h2>
-                <p>Please fill out the details below and our team will get back to you as soon as possible.</p>
+                <h2>Submit an Support Ticket</h2>
+                <p>Please provide the details below and an academic advisor will review your request shortly.</p>
             </div>
             
             <form id="ticket-form" class="support-form">
                 <div class="form-group">
-                    <label for="username">Your Name / Fan Name</label>
-                    <input type="text" id="username" required placeholder="e.g., Jane Doe">
+                    <label for="username">Your Full Name / Student ID</label>
+                    <input type="text" id="username" required placeholder="e.g., Jane Doe (ST12345)">
                 </div>
 
                 <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" required placeholder="yourname@example.com">
+                    <label for="email">Campus Email Address</label>
+                    <input type="email" id="email" required placeholder="studentname@university.edu">
                 </div>
 
                 <div class="form-group">
-                    <label for="category">Category</label>
+                    <label for="category">Inquiry Category</label>
                     <select id="category" required>
-                        <option value="" disabled selected>Select a category</option>
-                        <option value="Concert & Tickets">Concert & Tickets</option>
-                        <option value="Weverse Shop & Shipping">Weverse Shop & Shipping</option>
-                        <option value="Army Bomb / Lightstick">Army Bomb / Lightstick</option>
-                        <option value="Membership & Verification">Membership & Verification</option>
-                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="" disabled selected>Select an academic area</option>
+                        <option value="Course Registration">Course Registration</option>
+                        <option value="Exam & Grading Queries">Exam & Grading Queries</option>
+                        <option value="Scholarships & Financial Aid">Scholarships & Financial Aid</option>
+                        <option value="LMS & Campus IT Support">LMS & Campus IT Support</option>
+                        <option value="General Academic Counsel">General Academic Counsel</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" required placeholder="Brief summary of your issue">
+                    <label for="subject">Subject Title</label>
+                    <input type="text" id="subject" required placeholder="Brief summary of your inquiry">
                 </div>
 
                 <div class="form-group">
                     <label for="message">Detailed Description</label>
-                    <textarea id="message" rows="6" required placeholder="Describe your issue here in detail so we can help..."></textarea>
+                    <textarea id="message" rows="6" required placeholder="Please describe your academic issue or request here in detail..."></textarea>
                 </div>
 
                 <button type="submit" class="btn btn-submit">
-                    <i class="fa-solid fa-paper-plane"></i> Submit Ticket
+                    <i class="fa-solid fa-paper-plane"></i> Submit Request
                 </button>
             </form>
         </div>
     </main>
 
     <footer class="main-footer">
-        <p>&copy; 2026 BTS ARMY Helpdesk. Made with 💜 for ARMY.</p>
+        <p>&copy; 2026 Campus Student Support Services. All Rights Reserved.</p>
     </footer>
 
     <script src="js/storage.js"></script>

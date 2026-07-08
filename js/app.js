@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
             };
             const saved = TicketStorage.saveTicket(ticketData);
             if (saved) {
-                alert(`Purple Hearts! 💜 Your ticket (${saved.id}) has been submitted successfully.`);
+                alert(`Success! Your academic support request (${saved.id}) has been submitted successfully.`);
                 ticketForm.reset();
                 window.location.href = 'tickets.html';
             }
@@ -40,10 +40,10 @@ document.addEventListener('DOMContentLoaded', () => {
             if (filtered.length === 0) {
                 wrapper.innerHTML = `
                     <div class="empty-state">
-                        <i class="fa-solid fa-folder-open" style="font-size:3rem; color:#C0C0DF; margin-bottom:1rem;"></i>
-                        <h3>No Tickets Found</h3>
-                        <p>There are no tracking tickets matching this status view parameters.</p>
-                        <a href="create-ticket.html" class="btn btn-primary" style="margin-top: 1rem;">Create a Ticket</a>
+                        <i class="fa-solid fa-folder-open" style="font-size:3rem; color:#94A3B8; margin-bottom:1rem;"></i>
+                        <h3>No Records Listed</h3>
+                        <p>There are no tracking requests matching this status view parameter.</p>
+                        <a href="create-ticket.html" class="btn btn-primary" style="margin-top: 1rem;">Submit a Request</a>
                     </div>`;
                 return;
             }
@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <p class="ticket-message">${ticket.message}</p>
                     </div>
                     <div>
-                        <span class="status-badge ${ticket.status.toLowerCase().replace(' ', '-')}">${ticket.status}</span>
+                        <span class="status-badge ${ticket.status.toLowerCase().replace(' ', '-')}">${ticket.status === 'In Progress' ? 'Under Review' : ticket.status}</span>
                     </div>`;
                 wrapper.appendChild(card);
             });

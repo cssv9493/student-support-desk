@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ARMY Helpdesk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-hands-holding-heart"></i> ARMY Helpdesk
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="create-ticket.html" class="nav-link">Create Ticket</a>
+                <a href="tickets.html" class="nav-link">My Tickets</a>
+                <a href="dashboard.html" class="nav-link active">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="tickets-section">
+        <div class="tickets-container">
+            <div class="tickets-header">
+                <h2>Helpdesk Metrics Summary</h2>
+                <p>Real-time analytics and tracking summaries for all submitted community requests.</p>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card total">
+                    <div class="metric-icon"><i class="fa-solid fa-ticket"></i></div>
+                    <div class="metric-info">
+                        <h3 id="metric-total">0</h3>
+                        <p>Total Submissions</p>
+                    </div>
+                </div>
+
+                <div class="metric-card open">
+                    <div class="metric-icon"><i class="fa-solid fa-folder-open"></i></div>
+                    <div class="metric-info">
+                        <h3 id="metric-open">0</h3>
+                        <p>Open Status</p>
+                    </div>
+                </div>
+
+                <div class="metric-card progress">
+                    <div class="metric-icon"><i class="fa-solid fa-spinner"></i></div>
+                    <div class="metric-info">
+                        <h3 id="metric-progress">0</h3>
+                        <p>In Progress</p>
+                    </div>
+                </div>
+
+                <div class="metric-card resolved">
+                    <div class="metric-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <div class="metric-info">
+                        <h3 id="metric-resolved">0</h3>
+                        <p>Resolved Tickets</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 BTS ARMY Helpdesk. Made with 💜 for ARMY.</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

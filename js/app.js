@@ -80,4 +80,19 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Calculate and Inject Analytics Dashboard Metrics Counters
+    const totalEl = document.getElementById('metric-total');
+    const openEl = document.getElementById('metric-open');
+    const progressEl = document.getElementById('metric-progress');
+    const resolvedEl = document.getElementById('metric-resolved');
+
+    if (totalEl && openEl && progressEl && resolvedEl) {
+        const allTickets = TicketStorage.getAllTickets();
+
+        totalEl.textContent = allTickets.length;
+        openEl.textContent = allTickets.filter(t => t.status === 'Open').length;
+        progressEl.textContent = allTickets.filter(t => t.status === 'In Progress').length;
+        resolvedEl.textContent = allTickets.filter(t => t.status === 'Resolved').length;
+    }
 });

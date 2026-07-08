@@ -262,6 +262,11 @@ body {
     margin-bottom: 2rem;
 }
 
+.filter-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
 .filter-buttons {
     display: flex;
     gap: 0.5rem;
@@ -301,6 +306,11 @@ body {
     font-size: 0.85rem;
     color: #707085;
     margin: 0.5rem 0;
+}
+
+.ticket-meta span i {
+    color: var(--light-purple);
+    margin-right: 0.25rem;
 }
 
 .status-badge {
